@@ -1,0 +1,2 @@
+inside min at cell 7541 floor at 1e-6 2502204
+outside min at cell 5172 floor at 1e-6 2501668

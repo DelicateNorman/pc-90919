@@ -1,0 +1,4 @@
+Lower estimate from (13) = [0.00025799267211325025023435294093445386514843483540416482129716488615156030043 +/- 3.02e-78]
+Four altered parameter choices rejected.
+Discrete Green identity and first-row bound checked through size 50 (five samples).
+1004 exact minor transformations, squared-norm sums and mask controls passed.

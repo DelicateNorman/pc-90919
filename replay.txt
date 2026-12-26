@@ -1,0 +1,4 @@
+Positive root-free numerator/denominator degrees [[6, 2], [10, 2], [10, 6], [16, 8]]
+rejected no modulation
+rejected wrong sign
+rejected too large

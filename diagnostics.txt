@@ -1,0 +1,5 @@
+Five logarithmic-potential integrals passed.
+m^2 16.0 nodes 9 kept 9 omitted norm 0.0 radial rate 4.323506
+m^2 25.25 nodes 15 kept 15 omitted norm 0.0 radial rate 4.519112
+m^2 36.0 nodes 21 kept 20 omitted norm 2.06362e-39 radial rate 4.634364
+m^2 49.0 nodes 29 kept 28 omitted norm 1.65274e-55 radial rate 4.712935

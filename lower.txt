@@ -1,0 +1,2 @@
+Machin, Catalan, exponential, support, Fock and curvature checks passed.
+Lower bound rounded down to 9 places: 0.000257175
